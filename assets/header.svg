@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 270" width="1120" height="270" role="img" aria-labelledby="name description">
+  <title id="name">mahdi.fp1</title>
+  <desc id="description">Server monitoring and network diagnostics. Two server stacks exchange signals across a network.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#101318"/><stop offset="1" stop-color="#14181d"/>
+    </linearGradient>
+    <linearGradient id="plate" x2=".8" y2=".9">
+      <stop stop-color="#46515c"/><stop offset="1" stop-color="#252c36"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#242c36"/><stop offset="1" stop-color="#12161d"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".25" stop-color="white"/>
+    </linearGradient>
+    <mask id="gridMask"><rect x="464" width="656" height="270" fill="url(#fade)"/></mask>
+    <pattern id="grid" width="104" height="52" patternUnits="userSpaceOnUse">
+      <path d="M0 26 52 0 104 26 52 52Z" stroke="#313941" stroke-width=".85" fill="none"/>
+      <circle cx="52" r="2" fill="#54616c"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="270" rx="23"/></clipPath>
+    <g id="server" stroke-linejoin="round">
+      <path d="M-78 0 0 39 78 0V23L0 62 -78 23Z" fill="#0c1016" stroke="#697581" stroke-width="1.3"/>
+      <path d="M-78 0 0 39V62L-78 23Z" fill="url(#metal)" stroke="#596574" stroke-width="1.3"/>
+      <path d="M-78 0 0-39 78 0 0 39Z" fill="url(#plate)" stroke="#7b8896" stroke-width="1.3"/>
+      <path d="M-67 17 -54 23.5M-46 27.5l4 2" stroke="currentColor" stroke-width="3.7" stroke-linecap="round"/>
+      <path d="M14 39v9m6-12v9m6-12v9m6-12v9m6-12v9m6-12v9m6-12v9m6-12v9m6-12v9" stroke="#55616c" stroke-width="2.8"/>
+    </g>
+    <g id="hub">
+      <path d="M-13 0 0-6.5 13 0 0 6.5Z" fill="#14181d" stroke="currentColor" stroke-width="2"/>
+      <circle r="3" fill="currentColor"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="270" fill="url(#bg)"/>
+    <rect x="464" width="656" height="270" fill="url(#grid)" mask="url(#gridMask)" opacity=".8"/>
+    <g fill="none" stroke-width="2.7" stroke-linejoin="round">
+      <path d="m520 182 52 26 104-52 104 52 52-26 52 26 78-39 104 52 78-39" stroke="#fa8644"/>
+      <path d="M598 39 702 91 858 13 962 65 1014 39 1118 91" stroke="#56deca"/>
+      <path d="M755 166 832 127 884 153 984 103" stroke="#56deca"/>
+      <path d="m780 208 0 28 104 52M1014 39l104-52" stroke="#65707d" stroke-dasharray="4 6"/>
+    </g>
+    <g color="#fa8644">
+      <use xlink:href="#hub" x="572" y="208"/><use xlink:href="#hub" x="1066" y="221"/>
+      <use xlink:href="#hub" x="884" y="208"/>
+    </g>
+    <g color="#56deca">
+      <use xlink:href="#hub" x="598" y="39"/><use xlink:href="#hub" x="884" y="153"/>
+      <use xlink:href="#hub" x="1014" y="39"/>
+    </g>
+    <g transform="translate(955 76) scale(.74)" color="#56deca">
+      <use xlink:href="#server" y="58"/><use xlink:href="#server" y="29"/><use xlink:href="#server"/>
+      <path d="M-30 3 -8-8 9 2 32-9" stroke="currentColor" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="-30" cy="3" r="5" fill="currentColor"/><circle cx="32" cy="-9" r="5" fill="currentColor"/>
+    </g>
+    <g transform="translate(722 94) scale(1.09)" color="#ff914d">
+      <use xlink:href="#server" y="58"/><use xlink:href="#server" y="29"/><use xlink:href="#server"/>
+      <path d="M-78 0 0 39 78 0" fill="none" stroke="currentColor" stroke-width="2.6"/>
+      <path d="M-38 6 -23-1 -10 3 -7-14 3 14 12-4 23-1 35-7" stroke="currentColor" fill="none" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(57 0)">
+      <path d="M1 67h12l6-14 8 24 6-14h14" fill="none" stroke="#ff914d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="64" y="70" fill="#ff9c5e" font-family="Consolas,monospace" font-size="17" font-weight="bold" letter-spacing="3.5">OPEN SOURCE</text>
+      <text x="-3" y="158" fill="#f3f5f7" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="700" letter-spacing="-4">mahdi<tspan fill="#ff914d">.</tspan>fp1</text>
+      <text y="211" fill="#bcc5cd" font-family="Arial,Helvetica,sans-serif" font-size="26">Server monitoring &amp; network diagnostics</text>
+    </g>
+  </g>
+</svg>
